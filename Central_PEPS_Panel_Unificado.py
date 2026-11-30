@@ -40,10 +40,37 @@ ACCENT_BLUE = "#2563eb"
 ACCENT_BLUE_HOVER = "#1d4ed8"
 
 
+_BASE_DIR_CACHE = None
+
+
 def base_dir_path():
+    global _BASE_DIR_CACHE
+    if _BASE_DIR_CACHE is not None:
+        return _BASE_DIR_CACHE
     if getattr(sys, "frozen", False):
-        return os.path.dirname(sys.executable)
-    return os.path.dirname(os.path.abspath(__file__))
+        exe_dir = os.path.dirname(sys.executable)
+        try:
+            test_file = os.path.join(exe_dir, ".write_test")
+            with open(test_file, "w", encoding="utf-8") as f:
+                f.write("1")
+            os.remove(test_file)
+            _BASE_DIR_CACHE = exe_dir
+            return _BASE_DIR_CACHE
+        except Exception:
+            local_dir = os.path.join(os.environ.get("LOCALAPPDATA", os.path.expanduser("~")), "CentralPEPSPanel")
+            os.makedirs(local_dir, exist_ok=True)
+            for fname in (ARQUIVO_PAINEIS_TOTENS, ARQUIVO_PEPS):
+                src = os.path.join(exe_dir, fname)
+                dst = os.path.join(local_dir, fname)
+                if os.path.exists(src) and not os.path.exists(dst):
+                    try:
+                        shutil.copy2(src, dst)
+                    except Exception:
+                        pass
+            _BASE_DIR_CACHE = local_dir
+            return _BASE_DIR_CACHE
+    _BASE_DIR_CACHE = os.path.dirname(os.path.abspath(__file__))
+    return _BASE_DIR_CACHE
 
 
 DADOS_DEFAULT_PAINEIS_TOTENS = {

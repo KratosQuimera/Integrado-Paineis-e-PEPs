@@ -16,6 +16,7 @@ for arquivo_json in ("config_paineis_totens.json", "config_peps.json"):
         include_files.append((arquivo_json, arquivo_json))
 
 build_exe_options = {
+    "include_msvcr": True,
     "packages": [
         "customtkinter",
         "tkinter",
