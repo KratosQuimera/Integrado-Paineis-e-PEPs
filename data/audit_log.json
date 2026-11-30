@@ -1,0 +1,164 @@
+[
+  {
+    "id": "1796017257850-atnkqe",
+    "timestamp": 1796017257850,
+    "formattedTime": "30/11/2026 05:40:57",
+    "severity": "info",
+    "category": "monitoring",
+    "actor": "Operador",
+    "message": "Varredura inicial automática concluída (16 hosts verificados)."
+  },
+  {
+    "id": "1796017257481-ea7e6d",
+    "timestamp": 1796017257481,
+    "formattedTime": "30/11/2026 05:40:57",
+    "severity": "success",
+    "category": "system",
+    "actor": "Sistema",
+    "message": "Painel Centralizado PEPS & Painéis inicializado com arquivos JSON separados (Painéis/Totens + PEPS). Ciclo de reinício automático: 3 horas."
+  },
+  {
+    "id": "1796017192119-ozome2",
+    "timestamp": 1796017192119,
+    "formattedTime": "30/11/2026 05:39:52",
+    "severity": "info",
+    "category": "monitoring",
+    "actor": "Operador",
+    "message": "Varredura inicial automática concluída (16 hosts verificados)."
+  },
+  {
+    "id": "1796017191680-yzujbh",
+    "timestamp": 1796017191680,
+    "formattedTime": "30/11/2026 05:39:51",
+    "severity": "success",
+    "category": "system",
+    "actor": "Sistema",
+    "message": "Painel Centralizado PEPS & Painéis inicializado com arquivos JSON separados (Painéis/Totens + PEPS). Ciclo de reinício automático: 3 horas."
+  },
+  {
+    "id": "1796016772508-jtoggt",
+    "timestamp": 1796016772508,
+    "formattedTime": "30/11/2026 05:32:52",
+    "severity": "info",
+    "category": "monitoring",
+    "actor": "Operador",
+    "message": "Varredura inicial automática concluída (16 hosts verificados)."
+  },
+  {
+    "id": "1796016772144-b9m58s",
+    "timestamp": 1796016772144,
+    "formattedTime": "30/11/2026 05:32:52",
+    "severity": "success",
+    "category": "system",
+    "actor": "Sistema",
+    "message": "Painel Centralizado PEPS & Painéis inicializado com arquivos JSON separados (Painéis/Totens + PEPS). Ciclo de reinício automático: 3 horas."
+  },
+  {
+    "id": "1796016763139-su51bp",
+    "timestamp": 1796016763139,
+    "formattedTime": "30/11/2026 05:32:43",
+    "severity": "info",
+    "category": "monitoring",
+    "actor": "Operador",
+    "message": "Varredura inicial automática concluída (16 hosts verificados)."
+  },
+  {
+    "id": "1796016762751-p1mt09",
+    "timestamp": 1796016762751,
+    "formattedTime": "30/11/2026 05:32:42",
+    "severity": "success",
+    "category": "system",
+    "actor": "Sistema",
+    "message": "Painel Centralizado PEPS & Painéis inicializado com arquivos JSON separados (Painéis/Totens + PEPS). Ciclo de reinício automático: 3 horas."
+  },
+  {
+    "id": "1796016645014-olh3wh",
+    "timestamp": 1796016645014,
+    "formattedTime": "30/11/2026 05:30:45",
+    "severity": "info",
+    "category": "monitoring",
+    "actor": "Operador",
+    "message": "Varredura inicial automática concluída (16 hosts verificados)."
+  },
+  {
+    "id": "1796016644711-3lmlgm",
+    "timestamp": 1796016644711,
+    "formattedTime": "30/11/2026 05:30:44",
+    "severity": "success",
+    "category": "system",
+    "actor": "Sistema",
+    "message": "Painel Centralizado PEPS & Painéis inicializado com sucesso. Ciclo de reinício automático configurado para 3 horas."
+  },
+  {
+    "id": "1796013458540-hqd3zv",
+    "timestamp": 1796013458540,
+    "formattedTime": "30/11/2026 04:37:38",
+    "severity": "info",
+    "category": "monitoring",
+    "actor": "Operador",
+    "message": "Varredura inicial automática concluída (16 hosts verificados)."
+  },
+  {
+    "id": "1796013458231-ai4wt5",
+    "timestamp": 1796013458231,
+    "formattedTime": "30/11/2026 04:37:38",
+    "severity": "success",
+    "category": "system",
+    "actor": "Sistema",
+    "message": "Painel Centralizado PEPS & Painéis inicializado com sucesso. Ciclo de reinício automático configurado para 3 horas."
+  },
+  {
+    "id": "1796013390597-hv7ymq",
+    "timestamp": 1796013390597,
+    "formattedTime": "30/11/2026 04:36:30",
+    "severity": "info",
+    "category": "monitoring",
+    "actor": "Operador",
+    "message": "Varredura inicial automática concluída (16 hosts verificados)."
+  },
+  {
+    "id": "1796013390201-iqs6qr",
+    "timestamp": 1796013390201,
+    "formattedTime": "30/11/2026 04:36:30",
+    "severity": "success",
+    "category": "system",
+    "actor": "Sistema",
+    "message": "Painel Centralizado PEPS & Painéis inicializado com sucesso. Ciclo de reinício automático configurado para 3 horas."
+  },
+  {
+    "id": "1796012663868-l1h4se",
+    "timestamp": 1796012663868,
+    "formattedTime": "30/11/2026 04:24:23",
+    "severity": "info",
+    "category": "monitoring",
+    "actor": "Operador",
+    "message": "Varredura inicial automática concluída (16 hosts verificados)."
+  },
+  {
+    "id": "1796012663546-9zyn31",
+    "timestamp": 1796012663546,
+    "formattedTime": "30/11/2026 04:24:23",
+    "severity": "success",
+    "category": "system",
+    "actor": "Sistema",
+    "message": "Painel Centralizado PEPS & Painéis inicializado com sucesso. Ciclo de reinício automático configurado para 3 horas."
+  },
+  {
+    "id": "1796012658123-0xijp4",
+    "timestamp": 1796012658123,
+    "formattedTime": "30/11/2026 04:24:18",
+    "severity": "info",
+    "category": "monitoring",
+    "actor": "Operador",
+    "message": "Varredura inicial automática concluída (16 hosts verificados)."
+  },
+  {
+    "id": "1796012657755-blrzl8",
+    "timestamp": 1796012657755,
+    "formattedTime": "30/11/2026 04:24:17",
+    "severity": "success",
+    "category": "system",
+    "actor": "Sistema",
+    "message": "Painel Centralizado PEPS & Painéis inicializado com sucesso. Ciclo de reinício automático configurado para 3 horas."
+  }
+]

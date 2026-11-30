@@ -1,0 +1,314 @@
+'Paineis' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+========================================================
+  Gerando instalador .MSI com cx_Freeze...
+========================================================
+
+Requirement already satisfied: pip in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (26.3)
+Requirement already satisfied: cx_Freeze in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (8.7.4)
+Requirement already satisfied: customtkinter in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (6.0.0)
+Requirement already satisfied: freeze-core>=0.6.1 in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (from cx_Freeze) (0.8.1)
+Requirement already satisfied: packaging>=25.0 in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (from cx_Freeze) (26.0)
+Requirement already satisfied: setuptools<85.0,>=78.1.1 in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (from cx_Freeze) (84.2.1)
+Requirement already satisfied: lief<1.1.0,>=0.16.0 in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (from cx_Freeze) (1.0.0)
+Requirement already satisfied: darkdetect in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (from customtkinter) (0.8.0)
+Requirement already satisfied: filelock>=3.20.3 in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (from freeze-core>=0.6.1->cx_Freeze) (4.3.2)
+Requirement already satisfied: cabarchive>=0.2.4 in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (from freeze-core>=0.6.1->cx_Freeze) (0.2.5)
+Requirement already satisfied: striprtf>=0.0.26 in C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages (from freeze-core>=0.6.1->cx_Freeze) (0.0.35)
+running bdist_msi
+running build
+running build_exe
+running egg_info
+creating src\Central_PEPS_e_Paineis.egg-info
+writing src\Central_PEPS_e_Paineis.egg-info\PKG-INFO
+writing dependency_links to src\Central_PEPS_e_Paineis.egg-info\dependency_links.txt
+writing top-level names to src\Central_PEPS_e_Paineis.egg-info\top_level.txt
+writing manifest file 'src\Central_PEPS_e_Paineis.egg-info\SOURCES.txt'
+reading manifest file 'src\Central_PEPS_e_Paineis.egg-info\SOURCES.txt'
+writing manifest file 'src\Central_PEPS_e_Paineis.egg-info\SOURCES.txt'
+Traceback (most recent call last):
+  File "C:\Users\16763\Desktop\Progs\Formatação\BATs\Todas\PEPS\Painel Integrado\central-peps-&-painéis-—-noc-hospitalar (4)\setup_msi.py", line 82, in <module>
+    setup(
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\__init__.py", line 81, in setup
+    return setuptools.setup(**attrs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\__init__.py", line 117, in setup
+    return distutils.core.setup(**attrs)  # type: ignore[return-value]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\core.py", line 168, in setup
+    return run_commands(dist)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\core.py", line 184, in run_commands
+    dist.run_commands()
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\dist.py", line 1028, in run_commands
+    self.run_command(cmd)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\dist.py", line 1106, in run_command
+    super().run_command(command)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\dist.py", line 1047, in run_command
+    cmd_obj.run()
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\command\bdist_msi.py", line 1325, in run
+    self.run_command("build")
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\cmd.py", line 342, in run_command
+    self.distribution.run_command(command)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\dist.py", line 1106, in run_command
+    super().run_command(command)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\dist.py", line 1047, in run_command
+    cmd_obj.run()
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\command\build.py", line 137, in run
+    self.run_command(cmd_name)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\cmd.py", line 342, in run_command
+    self.distribution.run_command(command)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\dist.py", line 1106, in run_command
+    super().run_command(command)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\setuptools\_distutils\dist.py", line 1047, in run_command
+    cmd_obj.run()
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\command\build_exe.py", line 336, in run
+    freezer: Freezer = Freezer(
+                       ^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\freezer.py", line 913, in __init__
+    Freezer.__init__(self, *args, **kwargs)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\freezer.py", line 189, in __init__
+    self.finder: ModuleFinder = self._get_module_finder()
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\freezer.py", line 455, in _get_module_finder
+    finder.include_package(name)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 899, in include_package
+    module = self._import_module(name, deferred_imports, caller)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 278, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 312, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 344, in _internal_import_module
+    parent_module = self._internal_import_module(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 344, in _internal_import_module
+    parent_module = self._internal_import_module(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 312, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 312, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 344, in _internal_import_module
+    parent_module = self._internal_import_module(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 312, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 312, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 312, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 312, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 312, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 278, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 527, in _load_module_code
+    module.hook(self)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\module.py", line 354, in __call__
+    method(finder, self.module)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\hooks\_pil_.py", line 22, in pil
+    finder.include_package("PIL")
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 901, in include_package
+    self._import_all_sub_modules(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 233, in _import_all_sub_modules
+    sub_module = self._internal_import_module(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 695, in _scan_code
+    imported_module = self._import_module(
+                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 278, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 344, in _internal_import_module
+    parent_module = self._internal_import_module(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 535, in _load_module_code
+    self._scan_code(module, deferred_imports)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 723, in _scan_code
+    self._scan_code(
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 703, in _scan_code
+    self._ensure_from_list(
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 187, in _ensure_from_list
+    self._import_module(sub_module_name, deferred_imports, caller)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 278, in _import_module
+    module = self._internal_import_module(name, deferred_imports)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 375, in _internal_import_module
+    module = self._load_module(name, path, deferred_imports, parent_module)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 470, in _load_module
+    if self._load_module_code(module, deferred_imports):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\finder.py", line 527, in _load_module_code
+    module.hook(self)
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\hooks\qthooks.py", line 269, in qt_qtnetwork
+    copy_qt_files(finder, name, "PluginsPath", "networkaccess")
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\hooks\qthooks.py", line 161, in copy_qt_files
+    for source_path, target_path in _get_qt_files(name, variable, arg):
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\hooks\qthooks.py", line 136, in _get_qt_files
+    source_path, target_path = get_qt_paths(name, variable)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\hooks\qthooks.py", line 127, in get_qt_paths
+    libraryinfo_paths = _qt_libraryinfo_paths(name)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\cx_Freeze\hooks\qthooks.py", line 36, in _qt_libraryinfo_paths
+    qtcore = resolve_name(f"{name}.QtCore")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\pkgutil.py", line 715, in resolve_name
+    result = getattr(result, p)
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\16763\AppData\Local\Programs\Python\Python311\Lib\site-packages\PySide6\__init__.py", line 127, in __getattr__
+    raise AttributeError(f"module '{__name__}' has no attribute '{name}' :)")
+AttributeError: module 'PySide6' has no attribute 'QtCore' :)
+[ERRO] Falha ao gerar o arquivo .MSI.
+Pressione qualquer tecla para continuar. . .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

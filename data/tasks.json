@@ -1,0 +1,74 @@
+[
+  {
+    "id": "task-icmp-paineis",
+    "name": "Monitoramento ICMP — Painéis",
+    "category": "painel",
+    "description": "Varredura contínua de latência e disponibilidade dos painéis de chamada.",
+    "status": "running",
+    "intervalSec": 30,
+    "lastRunAt": 1796017252735,
+    "executions": 9,
+    "autoRestartEnabled": true,
+    "critical": true
+  },
+  {
+    "id": "task-icmp-totens",
+    "name": "Monitoramento ICMP — Totens",
+    "category": "totem",
+    "description": "Verificação de conectividade e status dos totens de auto-atendimento.",
+    "status": "running",
+    "intervalSec": 30,
+    "lastRunAt": 1796017252735,
+    "executions": 9,
+    "autoRestartEnabled": true,
+    "critical": true
+  },
+  {
+    "id": "task-peps-sync",
+    "name": "Sincronizador de Estações PEPS",
+    "category": "peps",
+    "description": "Validação de terminais clínicos PEPS e integridade do arquivo JSON.",
+    "status": "running",
+    "intervalSec": 30,
+    "lastRunAt": 1796017252735,
+    "executions": 9,
+    "autoRestartEnabled": true,
+    "critical": true
+  },
+  {
+    "id": "task-sla-collector",
+    "name": "Coletor de Métricas SLA",
+    "category": "monitoramento",
+    "description": "Consolidação em tempo real dos índices de disponibilidade e CSV.",
+    "status": "running",
+    "intervalSec": 60,
+    "lastRunAt": 1796017252735,
+    "executions": 6,
+    "autoRestartEnabled": true,
+    "critical": false
+  },
+  {
+    "id": "task-audit-flush",
+    "name": "Auditoria & Persistência de Logs",
+    "category": "auditoria",
+    "description": "Gravação síncrona de eventos operacionais e ciclos de reinício.",
+    "status": "running",
+    "intervalSec": 15,
+    "lastRunAt": 1796017252735,
+    "executions": 15,
+    "autoRestartEnabled": true,
+    "critical": true
+  },
+  {
+    "id": "task-vnc-watchdog",
+    "name": "Watchdog Remoto VNC / Reset",
+    "category": "manutencao",
+    "description": "Prontidão para abertura de sessões UltraVNC e comandos de reboot remoto.",
+    "status": "running",
+    "intervalSec": 45,
+    "lastRunAt": 1796017237725,
+    "executions": 6,
+    "autoRestartEnabled": true,
+    "critical": false
+  }
+]

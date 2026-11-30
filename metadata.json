@@ -1,0 +1,6 @@
+{
+  "name": "Central PEPS & Painéis — NOC Hospitalar",
+  "description": "Painel centralizado unificado para monitoramento de painéis, totens e estações PEPS, gerenciamento de tarefas, reinício automático a cada 3 horas e auditoria contínua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

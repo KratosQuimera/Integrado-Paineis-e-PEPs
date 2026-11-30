@@ -1,0 +1,66 @@
+{
+  "LOCALHOST-SRV": {
+    "online": 159,
+    "offline": 0
+  },
+  "PEPS-ENF-02": {
+    "online": 159,
+    "offline": 0
+  },
+  "PAINEL-PED-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "PAINEL-IMG-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "TOTEM-LAB-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "PAINEL-CC-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "TOTEM-ENT-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "TOTEM-ENT-02": {
+    "online": 159,
+    "offline": 0
+  },
+  "PAINEL-REC-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "PEPS-TRI-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "PEPS-ENF-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "PAINEL-PS-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "TOTEM-PS-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "TOTEM-AMB-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "PEPS-MED-01": {
+    "online": 159,
+    "offline": 0
+  },
+  "PAINEL-FARM-01": {
+    "online": 159,
+    "offline": 0
+  }
+}
