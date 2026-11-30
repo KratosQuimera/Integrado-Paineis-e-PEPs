@@ -156,6 +156,7 @@ class AppGerenciadorUnificado(ctk.CTk):
         self.geometry("1480x920")
         self.minsize(1160, 720)
         self.configure(fg_color=BG_MAIN)
+        self._aplicar_icone_janela()
 
         self.total_execucoes = 0
         self.ciclos_reinicio = 0
@@ -204,6 +205,21 @@ class AppGerenciadorUnificado(ctk.CTk):
         self.ciclo_piscar()
         threading.Thread(target=self.loop_monitoramento, daemon=True).start()
         threading.Thread(target=self.loop_auto_reinicio_3h, daemon=True).start()
+
+    def _aplicar_icone_janela(self):
+        candidatos = []
+        if hasattr(sys, "_MEIPASS"):
+            candidatos.append(os.path.join(sys._MEIPASS, "icone.ico"))
+        if getattr(sys, "frozen", False):
+            candidatos.append(os.path.join(os.path.dirname(sys.executable), "icone.ico"))
+        candidatos.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "icone.ico"))
+        for caminho in candidatos:
+            if os.path.exists(caminho):
+                try:
+                    self.iconbitmap(caminho)
+                    break
+                except Exception:
+                    pass
 
     # ---------------- ESTRUTURA VISUAL ALINHADA AO PAINEL WEB ---------------- #
     def _construir_estrutura_ui(self):

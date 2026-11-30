@@ -20,7 +20,12 @@ if errorlevel 1 (
     exit /b 1
 )
 
-python -m PyInstaller --noconfirm --onefile --windowed --collect-all customtkinter --name "CentralPEPSPanel" Central_PEPS_Panel_Unificado.py
+set ICON_ARGS=
+if exist "icone.ico" (
+    set ICON_ARGS=--icon="icone.ico" --add-data "icone.ico;."
+)
+
+python -m PyInstaller --noconfirm --onefile --windowed --collect-all customtkinter %ICON_ARGS% --name "CentralPEPSPanel" Central_PEPS_Panel_Unificado.py
 if errorlevel 1 (
     echo [ERRO] Falha ao gerar o arquivo .EXE.
     pause

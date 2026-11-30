@@ -10,10 +10,10 @@ include_files = [
     (ctk_path, "customtkinter"),
 ]
 
-# Inclui os JSONs separados caso existam na pasta do projeto
-for arquivo_json in ("config_paineis_totens.json", "config_peps.json"):
-    if os.path.exists(arquivo_json):
-        include_files.append((arquivo_json, arquivo_json))
+# Inclui os JSONs separados e o ícone caso existam na pasta do projeto
+for asset in ("config_paineis_totens.json", "config_peps.json", "icone.ico"):
+    if os.path.exists(asset):
+        include_files.append((asset, asset))
 
 build_exe_options = {
     "include_msvcr": True,
@@ -92,7 +92,7 @@ executables = [
         script="Central_PEPS_Panel_Unificado.py",
         base=base,
         target_name="CentralPEPSPanel.exe",
-        # icon="icone.ico",  # Opcional: descomente se possuir um arquivo icone.ico
+        icon="icone.ico" if os.path.exists("icone.ico") else None,
     )
 ]
 

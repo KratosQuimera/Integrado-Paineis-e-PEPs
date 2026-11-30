@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="20" y1="16" x2="236" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#060a13" />
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="56" y1="40" x2="200" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="52" y1="128" x2="204" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#4ade80" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Rounded Container -->
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="6" />
+
+  <!-- Subtle Inner Medical/NOC Frame (Shield) -->
+  <path
+    d="M128 38L198 64V122C198 168.5 168.2 204.4 128 218C87.8 204.4 58 168.5 58 122V64L128 38Z"
+    fill="#0b1220"
+    stroke="url(#shieldGrad)"
+    stroke-width="11"
+    stroke-linejoin="round"
+  />
+
+  <!-- Subtle Top Status Bar inside Shield -->
+  <rect x="92" y="72" width="72" height="10" rx="5" fill="#1e293b" />
+  <circle cx="102" cy="77" r="3.5" fill="#38bdf8" />
+  <circle cx="115" cy="77" r="3.5" fill="#4ade80" />
+
+  <!-- Heartbeat / ICMP Network Pulse Line -->
+  <path
+    d="M52 132H88L104 98L124 164L144 110L158 132H204"
+    stroke="url(#pulseGrad)"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Live Pulse Node -->
+  <circle cx="204" cy="132" r="9" fill="#4ade80" />
+</svg>
