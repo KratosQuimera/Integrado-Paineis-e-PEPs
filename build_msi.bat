@@ -1,6 +1,6 @@
 @echo off
 cd /d "%~dp0"
-title Gerador de Instalador MSI - Central PEPS e Paineis
+title Gerador de Instalador MSI - Central unificada Peps e Paineis
 echo ========================================================
 echo   Gerando instalador .MSI com cx_Freeze...
 echo ========================================================
@@ -19,6 +19,8 @@ if not exist "Central_PEPS_Panel_Unificado.py" (
     pause
     exit /b 1
 )
+
+if exist "build" rmdir /s /q "build"
 
 python -m pip install --upgrade pip cx_Freeze customtkinter
 if errorlevel 1 (

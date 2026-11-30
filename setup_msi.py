@@ -46,44 +46,15 @@ build_exe_options = {
     ],
 }
 
-# Tabela de atalhos para Área de Trabalho e Menu Iniciar no instalador MSI
-shortcut_table = [
-    (
-        "DesktopShortcut",
-        "DesktopFolder",
-        "Central PEPS e Paineis",
-        "TARGETDIR",
-        "[TARGETDIR]CentralPEPSPanel.exe",
-        None,
-        "Painel Centralizado de Monitoramento Hospitalar",
-        None,
-        None,
-        None,
-        None,
-        "TARGETDIR",
-    ),
-    (
-        "StartMenuShortcut",
-        "ProgramMenuFolder",
-        "Central PEPS e Paineis",
-        "TARGETDIR",
-        "[TARGETDIR]CentralPEPSPanel.exe",
-        None,
-        "Painel Centralizado de Monitoramento Hospitalar",
-        None,
-        None,
-        None,
-        None,
-        "TARGETDIR",
-    ),
-]
-
 bdist_msi_options = {
     "upgrade_code": "{8B6F4C2A-9D31-4E5B-A1C2-7F8E9D0A1B2C}",
     "add_to_path": False,
+    "all_users": True,
     "initial_target_dir": r"[ProgramFiles64Folder]\CentralPEPSPanel",
-    "data": {"Shortcut": shortcut_table},
 }
+
+if os.path.exists("icone.ico"):
+    bdist_msi_options["install_icon"] = "icone.ico"
 
 base = "gui" if sys.platform == "win32" else None
 
@@ -93,14 +64,16 @@ executables = [
         base=base,
         target_name="CentralPEPSPanel.exe",
         icon="icone.ico" if os.path.exists("icone.ico") else None,
+        shortcut_name="Central unificada Peps e Paineis",
+        shortcut_dir="DesktopFolder",
     )
 ]
 
 setup(
-    name="Central PEPS e Paineis",
+    name="Central unificada Peps e Paineis",
     version="6.0.0",
-    description="Gerenciador Hospitalar Centralizado (Paineis, Totens e PEPS)",
-    author="Wagner & Elias",
+    description="Central unificada Peps e Paineis - By Wagner",
+    author="Wagner",
     packages=[],
     py_modules=[],
     options={

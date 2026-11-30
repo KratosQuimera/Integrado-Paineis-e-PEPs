@@ -426,6 +426,10 @@ export default function App() {
               <BookOpen className="h-3.5 w-3.5" />
             </button>
           </div>
+
+          <div className="pt-0.5 text-[11px] text-slate-400 dark:text-slate-500">
+            ® by Wagner
+          </div>
         </div>
       </aside>
 

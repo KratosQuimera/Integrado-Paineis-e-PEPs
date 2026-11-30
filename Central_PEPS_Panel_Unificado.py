@@ -152,7 +152,7 @@ def extrair_latencia_ping(stdout_text, elapsed_ms):
 class AppGerenciadorUnificado(ctk.CTk):
     def __init__(self):
         super().__init__()
-        self.title("Central PEPS & Painéis Unificada - By Wagner & Elias")
+        self.title("Central unificada Peps e Paineis - By Wagner")
         self.geometry("1480x920")
         self.minsize(1160, 720)
         self.configure(fg_color=BG_MAIN)
@@ -293,6 +293,14 @@ class AppGerenciadorUnificado(ctk.CTk):
             font=("Segoe UI", 11, "bold"),
             command=self.abrir_manual,
         ).pack(fill="x")
+
+        ctk.CTkLabel(
+            side_bottom,
+            text="® by Wagner",
+            font=("Segoe UI", 10),
+            text_color="#64748b",
+            anchor="w",
+        ).pack(fill="x", padx=2, pady=(6, 0))
 
         # 2. ÁREA PRINCIPAL DIREITA
         self.main_area = ctk.CTkFrame(self, fg_color=BG_MAIN, corner_radius=0)
